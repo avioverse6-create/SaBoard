@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.SaBoard" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#BFD2FF</item>
+        <item name="colorOnPrimary">#14243D</item>
+        <item name="colorSecondary">#BFC8DC</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#121316</item>
+        <item name="android:statusBarColor">#121316</item>
+        <item name="android:windowBackground">#121316</item>
+    </style>
+</resources>
