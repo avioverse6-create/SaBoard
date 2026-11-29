@@ -205,7 +205,7 @@ class SaKeyboardView(context: Context) : View(context) {
     }
     private fun drawEnter(c:Canvas,r:RectF) {
         paint.color=colorText(); paint.style=Paint.Style.STROKE; paint.strokeWidth=dp(2f); paint.strokeCap=Paint.Cap.ROUND
-        val p=Path().apply { moveTo(r.centerX()+dp(7f),r.centerY()-dp(7f)); lineTo(r.centerX()+dp(7f),r.centerY()+dp(4f)); lineTo(r.centerX()-dp(7f),r.centerY()+dp(4f)); moveTo(r.centerX()-dp(2f),r.centerY()-dp(1f)); lineTo(r.centerX()-dp(7f),r.centerY()+dp(4f)); lineTo(r.centerX()-dp(2f),r.centerY()+dp(9f) }
+        val p=Path().apply { moveTo(r.centerX()+dp(7f),r.centerY()-dp(7f)); lineTo(r.centerX()+dp(7f),r.centerY()+dp(4f)); lineTo(r.centerX()-dp(7f),r.centerY()+dp(4f)); moveTo(r.centerX()-dp(2f),r.centerY()-dp(1f)); lineTo(r.centerX()-dp(7f),r.centerY()+dp(4f)); lineTo(r.centerX()-dp(2f),r.centerY()+dp(9f)) }
         c.drawPath(p,paint); paint.style=Paint.Style.FILL
     }
     private fun drawPopup(c:Canvas,d:Float) {
