@@ -59,7 +59,7 @@ class SettingsActivity : Activity() {
         val line = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL; orientation = LinearLayout.HORIZONTAL }
         line.addView(label(title, 15f), LinearLayout.LayoutParams(0, -2, 1f)); line.addView(value)
         container.addView(line)
-        val slider = Slider(this).apply { valueFrom=min; valueTo=max; stepSize=1f; value=current.toFloat() }
+        val slider = Slider(this).apply { valueFrom=min; valueTo=max; stepSize=1f; this.value=current.toFloat() }
         slider.addOnChangeListener { _, v, fromUser -> if(fromUser) { value.text = "${v.toInt()}$suffix"; onChange(v.toInt()) } }
         container.addView(slider, LinearLayout.LayoutParams(-1, dp(42)))
         return slider to value
