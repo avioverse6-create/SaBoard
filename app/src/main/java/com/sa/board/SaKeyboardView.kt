@@ -27,7 +27,7 @@ class SaKeyboardView(context: Context) : View(context) {
     private fun light(): Boolean {
         return when(prefs.getString("theme","dark")) {
             "light" -> true
-            "system" -> (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
+            "system" -> (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) != Configuration.UI_MODE_NIGHT_YES
             else -> false
         }
     }
